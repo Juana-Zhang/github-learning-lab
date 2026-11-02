@@ -631,3 +631,11 @@ Learning update at 2026-11-01 11:10:38 UTC
 - Topic: GitHub Actions
 - What I learned: Added a practical note that can be expanded into a deeper example later.
 - Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
+
+## 2026-11-02
+
+Learning update at 2026-11-02 12:11:59 UTC
+
+- Topic: Docker basics
+- What I learned: Recorded a lightweight study update to keep the learning trail consistent.
+- Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
