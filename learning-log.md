@@ -655,3 +655,11 @@ Learning update at 2026-11-22 12:24:56 UTC
 - Topic: Docker basics
 - What I learned: Recorded a lightweight study update to keep the learning trail consistent.
 - Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
+
+## 2026-11-23
+
+Learning update at 2026-11-23 14:18:20 UTC
+
+- Topic: Model evaluation
+- What I learned: Documented one useful idea and a next step for future practice.
+- Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
