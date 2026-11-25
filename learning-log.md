@@ -663,3 +663,11 @@ Learning update at 2026-11-23 14:18:20 UTC
 - Topic: Model evaluation
 - What I learned: Documented one useful idea and a next step for future practice.
 - Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
+
+## 2026-11-25
+
+Learning update at 2026-11-25 14:05:30 UTC
+
+- Topic: README documentation
+- What I learned: Added a practical note that can be expanded into a deeper example later.
+- Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
