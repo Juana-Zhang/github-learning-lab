@@ -687,3 +687,11 @@ Learning update at 2026-11-29 13:09:04 UTC
 - Topic: RAG fundamentals
 - What I learned: Added a practical note that can be expanded into a deeper example later.
 - Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
+
+## 2026-11-30
+
+Learning update at 2026-11-30 15:07:46 UTC
+
+- Topic: Testing with pytest
+- What I learned: Recorded a lightweight study update to keep the learning trail consistent.
+- Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
