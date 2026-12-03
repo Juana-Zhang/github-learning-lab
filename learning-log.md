@@ -695,3 +695,11 @@ Learning update at 2026-11-30 15:07:46 UTC
 - Topic: Testing with pytest
 - What I learned: Recorded a lightweight study update to keep the learning trail consistent.
 - Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
+
+## 2026-12-03
+
+Learning update at 2026-12-03 03:36:16 UTC
+
+- Topic: Model evaluation
+- What I learned: Added a practical note that can be expanded into a deeper example later.
+- Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
