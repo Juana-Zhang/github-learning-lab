@@ -703,3 +703,11 @@ Learning update at 2026-12-03 03:36:16 UTC
 - Topic: Model evaluation
 - What I learned: Added a practical note that can be expanded into a deeper example later.
 - Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
+
+## 2026-12-04
+
+Learning update at 2026-12-04 13:51:36 UTC
+
+- Topic: Data cleaning
+- What I learned: Recorded a lightweight study update to keep the learning trail consistent.
+- Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
