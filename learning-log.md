@@ -751,3 +751,11 @@ Learning update at 2026-12-13 18:57:03 UTC
 - Topic: Model evaluation
 - What I learned: Documented one useful idea and a next step for future practice.
 - Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
+
+## 2026-12-14
+
+Learning update at 2026-12-14 20:37:36 UTC
+
+- Topic: Data cleaning
+- What I learned: Captured one small learning checkpoint and kept the project history current.
+- Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
