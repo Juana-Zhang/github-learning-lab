@@ -767,3 +767,11 @@ Learning update at 2026-12-16 15:14:43 UTC
 - Topic: Python data analysis
 - What I learned: Recorded a lightweight study update to keep the learning trail consistent.
 - Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
+
+## 2026-12-18
+
+Learning update at 2026-12-18 10:26:15 UTC
+
+- Topic: AI agent workflow
+- What I learned: Captured one small learning checkpoint and kept the project history current.
+- Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
