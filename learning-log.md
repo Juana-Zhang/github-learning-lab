@@ -791,3 +791,11 @@ Learning update at 2026-12-21 11:39:50 UTC
 - Topic: GitHub Actions
 - What I learned: Documented one useful idea and a next step for future practice.
 - Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
+
+## 2026-12-23
+
+Learning update at 2026-12-23 11:19:38 UTC
+
+- Topic: Model evaluation
+- What I learned: Added a practical note that can be expanded into a deeper example later.
+- Next step: Turn this note into either a short example, a checklist, or a cleaner explanation.
